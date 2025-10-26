@@ -1,0 +1,40 @@
+# TIFF files - large binary data files
+*.tif
+*.tiff
+*.raw
+
+# MATLAB files
+*.m
+*.mat
+*.zip
+
+# Python cache and temp files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.buildout/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Output files
+cropped_*.tif
+test_*.tif
+demo_*.tif
